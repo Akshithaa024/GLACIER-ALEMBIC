@@ -1,4 +1,12 @@
+// Initialize game variables and settings
 
+// Handle player movement and controls
+
+// Manage obstacles and collisions
+
+// Update the game state
+
+// Render game elements on the screen
 "use strict";
 
 // ==========================================
