@@ -1066,3 +1066,4 @@ render();
 
 console.log("G0832 GLACIER ALEMBIC INITIALIZED");
 console.log("20 levels loaded.");
+// Main game loop: updates and renders the game continuously
