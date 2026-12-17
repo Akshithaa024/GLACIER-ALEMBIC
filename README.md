@@ -43,3 +43,11 @@ GLACIER-ALEMBIC – A frozen adventure experience.
 - Simple game controls
 - Immersive glacier theme
 - User-friendly interface
+
+## Future Improvements
+
+- Add new game levels and challenges.
+- Improve player interaction.
+- Enhance visual effects and animations.
+- Optimize game performance.
+- Improve the overall user experience.
