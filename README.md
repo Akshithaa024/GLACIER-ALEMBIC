@@ -37,3 +37,9 @@ How to Run
 Project
 
 GLACIER-ALEMBIC – A frozen adventure experience.
+## Features
+
+- Interactive frozen adventure gameplay
+- Simple game controls
+- Immersive glacier theme
+- User-friendly interface
