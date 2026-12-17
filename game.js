@@ -843,6 +843,20 @@ function drawLabel(text, x, y) {
   ctx.fillText(text, x, y);
 }
 
+// Initialize the game environment
+
+// Set up the player and game objects
+
+// Process player input
+
+// Update active game elements
+
+// Check game conditions
+
+// Manage level transitions
+
+// Draw the current game frame
+
 // ==========================================
 // DRAW COMPLETE SCENE
 // ==========================================
