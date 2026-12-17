@@ -57,3 +57,9 @@ GLACIER-ALEMBIC – A frozen adventure experience.
 - Arrow keys: Move the player.
 - Spacebar: Pause or perform an action (if supported).
 - Restart: Restart the game using the available restart option.
+
+## Game Controls
+
+- Arrow keys: Move the player.
+- Spacebar: Pause or perform an action (if supported).
+- Restart: Restart the game using the available restart option.
